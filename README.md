@@ -12,7 +12,7 @@ The goal of this project is to transform raw entertainment data into meaningful 
 
 ## 🎯 Business Problem
 
-Streaming platforms contain thousands of movies and TV shows across different genres, countries, ratings, and release periods.
+Streaminng platforms contain thousands of movies and TV shows across different genres, countries, ratings, and release periods.
 
 Analyzing this information manually makes it difficult to answer questions such as:
 
